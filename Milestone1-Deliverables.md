@@ -23,7 +23,7 @@
 * The lecturer should be able to see the grades that he / she given.
 * The lecturer should be able to see the homeworks uploaded by the students.
 * Administrator should be able to create categories.
-* Administrator should be able to make content control. (Ex: Is is appropriate?)
+* Administrator should be able to make content control. (Ex: Is it appropriate?)
 * Administrator should be able to approve the lecturers for being a lecturer in the platform.
 * The user should be able to add courses to his/her “My Courses” page.
 * The user should be able to remove courses to his/her “My Courses” page.
