@@ -1,3 +1,54 @@
+# 1. Executive Summary
+
+This application called as “LearnWithUs”. LearnWithUs is an online co-learning platform which lets students to join video lessons, ask questions to their peers and answer other peers questions. Lecturers can upload lecture videos. Students can easily sign in and start to learn collaboratively. Students also can save videos to watch them later. After completing the lectures students can take exams to get the lecture certificate.
+
+There is an administrative panel of this website. Admin panel lets administrator to accept lecturers as an instructor in this learning space. Also, administrator can review the lecture videos before students see them. Administrator can approve video contents as appropriate to watch.
+Our project group has started to create mock ups, defining the requirements and deliverables.
+
+# 2. List and Status of Deliverables
+
+![](https://github.com/gulsahmkapucu/bounswe573-2022/blob/main/wiki_images/deliverables.png)
+
+# 3. Project Management Tools
+In this project as a project management tool “Jira” will be used for managing and following the tasks.
+We will upload our project documents to the “Confluence”.
+Also we will use “Slack” for internal chats and file sharings.
+“Visual Studio” will be used for development phase.
+“GitHub" will be used as version management system.
+
+# 4. Done Items List
+
+![](https://github.com/gulsahmkapucu/bounswe573-2022/blob/main/wiki_images/done.png)
+
+# 5. Mock Ups
+
+1- When users called https://www.learnwithus.com the user is redirected to the “Home Page”
+In the Home Page users can see Categories and Courses with quick descriptions. Users are required to register to join the lectures they’re interested in:
+
+![](https://github.com/gulsahmkapucu/bounswe573-2022/blob/main/wiki_images/mockups1.png)
+
+2- Second page is Registration Screen, users can easily register to the website only with their Name, Surname, Email and Password informations.
+
+![](https://github.com/gulsahmkapucu/bounswe573-2022/blob/main/wiki_images/mockups2.png)
+
+
+3- When users completed the registration process they can sign-in from Sign-In page.
+
+![](https://github.com/gulsahmkapucu/bounswe573-2022/blob/main/wiki_images/mockups3.png)
+
+4- After Sign-In process user can see his / her profile page. In the profile page there are courses that user joined to watch.
+
+![](https://github.com/gulsahmkapucu/bounswe573-2022/blob/main/wiki_images/mockups4.png)
+
+5- Users can search courses from the search bar or using “Courses” menu item from the side menu.
+
+![](https://github.com/gulsahmkapucu/bounswe573-2022/blob/main/wiki_images/mockups5.png)
+
+6- In the course page students can watch course videos, ask questions to their peers and answer the questions.
+
+![](https://github.com/gulsahmkapucu/bounswe573-2022/blob/main/wiki_images/mockups6.png)
+
+
 # Requirements For LearnWithUs
 
 1. The user should be able to create a profile.
