@@ -49,7 +49,7 @@ In the Home Page users can see Categories and Courses with quick descriptions. U
 ![](https://github.com/gulsahmkapucu/bounswe573-2022/blob/main/wiki_images/mockups6.png)
 
 
-# Requirements For LearnWithUs
+# 6. Requirements For LearnWithUs
 
 1. The user should be able to create a profile.
 2. The user should be able to sign in to the learning platform.
